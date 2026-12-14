@@ -61,8 +61,8 @@
     -webkit-backdrop-filter: none;
 
     border: none;
-    z-index: 100;
-    /* Standard z-index */
+    z-index: 0;
+    /* Stay below Gmail/Google header overlays such as Accounts and Google Apps */
 
     display: flex;
     align-items: center;
